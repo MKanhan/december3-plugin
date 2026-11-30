@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "december3": { "type": "http", "url": "https://december3.com.br/mcp" }
+  }
+}

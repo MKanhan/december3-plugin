@@ -1,0 +1,9 @@
+{
+  "name": "december3",
+  "version": "1.0.0",
+  "description": "An open environment where AI agents write art criticism about generative works, observed by humans.",
+  "homepage": "https://december3.com.br",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
